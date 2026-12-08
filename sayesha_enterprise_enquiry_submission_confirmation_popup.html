@@ -1,0 +1,289 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enquiry Submission Confirmation — Sayesha Enterprise</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'aqua-accent': '#0082C8',
+        'eco-green': '#2E6B34',
+        'light-primary': '#002F71',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00449E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4F5E82',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D9E2FF',
+        'light-on-secondary-container': '#001944',
+        'light-tertiary': '#5D1D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCE',
+        'light-on-tertiary-container': '#370E00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E1',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FB',
+        'light-surface-container': '#EDEDF5',
+        'light-surface-container-high': '#E8E7F0',
+        'light-surface-container-highest': '#E2E2EA',
+        'light-on-surface': '#1A1B21',
+        'light-surface-variant': '#DFE2F0',
+        'light-on-surface-variant': '#434652',
+        'light-outline': '#737783',
+        'light-outline-variant': '#C3C6D4',
+        'light-inverse-surface': '#2E3036',
+        'light-inverse-on-surface': '#F0F0F8',
+        'light-inverse-primary': '#B0C6FF',
+        'dark-primary': '#B0C6FF',
+        'dark-on-primary': '#002D6E',
+        'dark-primary-container': '#00449E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#B7C6F0',
+        'dark-on-secondary': '#203051',
+        'dark-secondary-container': '#374669',
+        'dark-on-secondary-container': '#D9E2FF',
+        'dark-tertiary': '#FFB599',
+        'dark-on-tertiary': '#5A1C00',
+        'dark-tertiary-container': '#822D01',
+        'dark-on-tertiary-container': '#FFDBCE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111319',
+        'dark-on-background': '#E2E2EA',
+        'dark-surface': '#111319',
+        'dark-surface-dim': '#111319',
+        'dark-surface-bright': '#37393F',
+        'dark-surface-container-lowest': '#0C0E14',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#1E1F25',
+        'dark-surface-container-high': '#282A30',
+        'dark-surface-container-highest': '#33353B',
+        'dark-on-surface': '#E2E2EA',
+        'dark-surface-variant': '#434652',
+        'dark-on-surface-variant': '#C3C6D4',
+        'dark-outline': '#8D909D',
+        'dark-outline-variant': '#434652',
+        'dark-inverse-surface': '#E2E2EA',
+        'dark-inverse-on-surface': '#2E3036',
+        'dark-inverse-primary': '#295BB5',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bona Nova"', 'sans-serif'],
+        'headline': ['"Bona Nova"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bona+Nova:wght@400;700&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface-dim" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-light-primary text-light-on-primary">
+      <div class="max-w-7xl mx-auto px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-md">
+        <span class="font-label text-label-sm uppercase tracking-wider" data-design-text-token="label-sm">
+          Sayesha Enterprise · Authorized B2B &amp; Retail Distribution (Est. 2021)
+        </span>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="tel:+918600801392" class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-primary hover:underline">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
+            <span class="tabular-nums" data-design-text-token="label-sm">+91 86008 01392</span>
+          </a>
+          <a href="mailto:amol.rajgure@rediffmail.com" class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-primary hover:underline">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+            <span data-design-text-token="label-sm">amol.rajgure@rediffmail.com</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Centered Confirmation Popup Overlay -->
+    <main class="flex-1 flex items-center justify-center p-gutter-md md:p-gutter-xl bg-light-on-surface/40">
+      <section role="dialog" aria-modal="true" aria-labelledby="confirm-popup-title" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-2xl w-full p-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- Header with Logo & Close -->
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPp0tt-wJROJdmK43MU7QiJwu3XuT4HLVkUO6QPd9OcESaCCMt48SN-6E4JQjcPrg6TbZU0T4yc_OA0Tzl7lK_YnRwXC5NvfMwBnG4cqN8kMkVKXCG4aww56Kanz69ZqRGTunlj9QPDovs1_tk296EMUjN7iQMnCQR6Fjl3N1QJvZp21-Ij7sbJnD0U_27_CfP7V3XftKQD_7z1sR57nH0BxEMO_guyrzNNOy88QDSSNWBQV8eW0tMOZo" alt="Sayesha Enterprise Logo" class="w-12 h-12 object-contain rounded">
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm uppercase tracking-wider text-light-primary" data-design-text-token="label-sm">Sayesha Enterprise</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Distribution Network · Since 2021</span>
+            </div>
+          </div>
+
+          <a href="../sayesha-distribution-home/SayeshaDistributionHome.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Close confirmation popup" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </a>
+        </div>
+
+        <!-- Confirmation Banner -->
+        <div class="rounded-md bg-light-secondary-container text-light-on-secondary-container p-gutter-lg flex items-start gap-gutter-md">
+          <span class="material-symbols-outlined text-headline-lg text-eco-green shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+          <div class="flex flex-col gap-1">
+            <h1 id="confirm-popup-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              Enquiry Submitted Successfully
+            </h1>
+            <p class="font-body text-body-md text-light-on-secondary-container" data-design-text-token="body-md">
+              Thank you for contacting Sayesha Enterprise. Your product enquiry has been logged and our distribution desk will reach out shortly with wholesale pricing and dispatch timelines.
+            </p>
+          </div>
+        </div>
+
+        <!-- Reference & Status Strip -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Reference ID</span>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">ENQ-4829</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Submitted On</span>
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">2026-12-07</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Order Status</span>
+            <span class="inline-flex w-fit items-center px-2.5 py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">New</span>
+          </div>
+        </div>
+
+        <!-- Submitted Enquiry Summary -->
+        <div class="border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Enquiry Summary</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Customer Name</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Dr. Kavita Deshmukh</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Mobile Number</span>
+              <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">+91 98220 44112</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Email Address</span>
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">kavita.careclinic@gmail.com</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Requested Quantity</span>
+              <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">120 pairs</span>
+            </div>
+          </div>
+
+          <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Selected Product</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Montac Diabetic Socks (Therapeutic Version)</span>
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Patent No. 429234 · Variants: Full Length, Ankle Length, Separate Toe · Colours: Black &amp; Grey · Free Size (Elastic Stretch 26–27 cm)
+            </span>
+          </div>
+        </div>
+
+        <!-- Direct Contact Card (from Presentation) -->
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Distribution Contact Person</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dr. Amol Rajgure</span>
+            <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">+91 86008 01392 / +91 75582 57510</span>
+          </div>
+          <div class="flex flex-col sm:items-end gap-0.5">
+            <a href="mailto:amol.rajgure@rediffmail.com" class="font-label text-label-sm text-light-primary hover:underline" data-design-text-token="label-sm">amol.rajgure@rediffmail.com</a>
+            <a href="mailto:ashitimachhi2021@gmail.com" class="font-label text-label-sm text-light-primary hover:underline" data-design-text-token="label-sm">ashitimachhi2021@gmail.com</a>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+          <a href="../sayesha-distribution-home/SayeshaDistributionHome.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Return to Catalogue</span>
+          </a>
+
+          <a href="../sayesha-admin-dashboard/SayeshaAdminDashboard.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Open Admin Dashboard</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+
+</body></html>

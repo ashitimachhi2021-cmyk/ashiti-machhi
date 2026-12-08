@@ -1,0 +1,560 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Enquiries Dashboard — Sayesha Enterprise</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'aqua-accent': '#0082C8',
+        'eco-green': '#2E6B34',
+        'light-primary': '#002F71',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00449E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4F5E82',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D9E2FF',
+        'light-on-secondary-container': '#001944',
+        'light-tertiary': '#5D1D00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCE',
+        'light-on-tertiary-container': '#370E00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E1',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FB',
+        'light-surface-container': '#EDEDF5',
+        'light-surface-container-high': '#E8E7F0',
+        'light-surface-container-highest': '#E2E2EA',
+        'light-on-surface': '#1A1B21',
+        'light-surface-variant': '#DFE2F0',
+        'light-on-surface-variant': '#434652',
+        'light-outline': '#737783',
+        'light-outline-variant': '#C3C6D4',
+        'light-inverse-surface': '#2E3036',
+        'light-inverse-on-surface': '#F0F0F8',
+        'light-inverse-primary': '#B0C6FF',
+        'dark-primary': '#B0C6FF',
+        'dark-on-primary': '#002D6E',
+        'dark-primary-container': '#00449E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#B7C6F0',
+        'dark-on-secondary': '#203051',
+        'dark-secondary-container': '#374669',
+        'dark-on-secondary-container': '#D9E2FF',
+        'dark-tertiary': '#FFB599',
+        'dark-on-tertiary': '#5A1C00',
+        'dark-tertiary-container': '#822D01',
+        'dark-on-tertiary-container': '#FFDBCE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111319',
+        'dark-on-background': '#E2E2EA',
+        'dark-surface': '#111319',
+        'dark-surface-dim': '#111319',
+        'dark-surface-bright': '#37393F',
+        'dark-surface-container-lowest': '#0C0E14',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#1E1F25',
+        'dark-surface-container-high': '#282A30',
+        'dark-surface-container-highest': '#33353B',
+        'dark-on-surface': '#E2E2EA',
+        'dark-surface-variant': '#434652',
+        'dark-on-surface-variant': '#C3C6D4',
+        'dark-outline': '#8D909D',
+        'dark-outline-variant': '#434652',
+        'dark-inverse-surface': '#E2E2EA',
+        'dark-inverse-on-surface': '#2E3036',
+        'dark-inverse-primary': '#295BB5',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bona Nova"', 'sans-serif'],
+        'headline': ['"Bona Nova"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bona+Nova:wght@400;700&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-light-primary text-light-on-primary">
+      <div class="max-w-7xl mx-auto px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-md">
+        <span class="font-label text-label-sm uppercase tracking-wider" data-design-text-token="label-sm">
+          Sayesha Enterprise · Owner Operations &amp; Enquiry Desk
+        </span>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="tel:+918600801392" class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-primary hover:underline">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
+            <span class="tabular-nums" data-design-text-token="label-sm">+91 86008 01392</span>
+          </a>
+          <a href="mailto:amol.rajgure@rediffmail.com" class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-primary hover:underline">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+            <span data-design-text-token="label-sm">amol.rajgure@rediffmail.com</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-3 flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPp0tt-wJROJdmK43MU7QiJwu3XuT4HLVkUO6QPd9OcESaCCMt48SN-6E4JQjcPrg6TbZU0T4yc_OA0Tzl7lK_YnRwXC5NvfMwBnG4cqN8kMkVKXCG4aww56Kanz69ZqRGTunlj9QPDovs1_tk296EMUjN7iQMnCQR6Fjl3N1QJvZp21-Ij7sbJnD0U_27_CfP7V3XftKQD_7z1sR57nH0BxEMO_guyrzNNOy88QDSSNWBQV8eW0tMOZo" alt="Sayesha Enterprise Logo" class="w-12 h-12 object-contain rounded">
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-light-primary leading-tight" data-design-text-token="headline-sm">Sayesha Enterprise</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Admin Enquiries &amp; Order Status</span>
+          </div>
+        </div>
+
+        <nav aria-label="Admin Navigation" class="flex items-center gap-gutter-lg shrink-0">
+          <a href="../sayesha-distribution-home/SayeshaDistributionHome.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-1.5 px-gutter-md py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Storefront</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Page Title & Summary Metrics -->
+      <section class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase tracking-wider text-light-primary" data-design-text-token="label-sm">Customer Enquiry Management</span>
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Enquiries &amp; Order Pipeline
+            </h1>
+          </div>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Track incoming product enquiries, customer contact details, quantities, and order status.
+          </span>
+        </div>
+
+        <!-- KPI Row -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Total Enquiries</span>
+            <span id="stat-total" class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">0</span>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">New / Unread</span>
+            <span id="stat-new" class="font-headline text-headline-md text-aqua-accent tabular-nums" data-design-text-token="headline-md">0</span>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Quoted / Contacted</span>
+            <span id="stat-quoted" class="font-headline text-headline-md text-light-secondary tabular-nums" data-design-text-token="headline-md">0</span>
+          </article>
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-1">
+            <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Dispatched / Done</span>
+            <span id="stat-dispatched" class="font-headline text-headline-md text-eco-green tabular-nums" data-design-text-token="headline-md">0</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Filter & Search Controls -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Filter by order status">
+          <button type="button" data-status="All" onclick="setStatusFilter(&#39;All&#39;)" class="status-tab px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-primary text-light-on-primary transition-colors duration-state-change">All</button>
+          <button type="button" data-status="New" onclick="setStatusFilter(&#39;New&#39;)" class="status-tab px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">New</button>
+          <button type="button" data-status="Contacted" onclick="setStatusFilter(&#39;Contacted&#39;)" class="status-tab px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">Contacted</button>
+          <button type="button" data-status="Quoted" onclick="setStatusFilter(&#39;Quoted&#39;)" class="status-tab px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">Quoted</button>
+          <button type="button" data-status="Dispatched" onclick="setStatusFilter(&#39;Dispatched&#39;)" class="status-tab px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">Dispatched</button>
+          <button type="button" data-status="Completed" onclick="setStatusFilter(&#39;Completed&#39;)" class="status-tab px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">Completed</button>
+        </div>
+
+        <div class="relative w-full lg:w-80">
+          <span class="material-symbols-outlined text-light-on-surface-variant text-title-md absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+          <input id="search-input" type="search" oninput="renderTable()" placeholder="Search customer, phone, or product..." class="w-full pl-10 pr-3 py-2 rounded border border-light-outline-variant bg-light-surface font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+      </section>
+
+      <!-- Enquiries Table -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th class="px-gutter-lg py-3 font-label text-label-sm uppercase text-light-on-surface-variant">Enquiry ID &amp; Date</th>
+                <th class="px-gutter-lg py-3 font-label text-label-sm uppercase text-light-on-surface-variant">Customer</th>
+                <th class="px-gutter-lg py-3 font-label text-label-sm uppercase text-light-on-surface-variant">Contact Details</th>
+                <th class="px-gutter-lg py-3 font-label text-label-sm uppercase text-light-on-surface-variant">Selected Product</th>
+                <th class="px-gutter-lg py-3 font-label text-label-sm uppercase text-light-on-surface-variant">Qty</th>
+                <th class="px-gutter-lg py-3 font-label text-label-sm uppercase text-light-on-surface-variant">Order Status</th>
+                <th class="px-gutter-lg py-3 font-label text-label-sm uppercase text-light-on-surface-variant text-right">Details</th>
+              </tr>
+            </thead>
+            <tbody id="enquiries-tbody" class="divide-y divide-light-outline-variant">
+              <!-- Populated dynamically -->
+            </tbody>
+          </table>
+        </div>
+        <div id="empty-state" class="hidden p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant" aria-hidden="true">inbox</span>
+          <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">No matching enquiries found</p>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Adjust your status filter or search query.</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-8 mt-auto">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-md" data-design-text-token="body-md">Sayesha Enterprise · Distribution Network Admin (Since 2021)</span>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="tel:+918600801392" class="font-label text-label-sm hover:underline tabular-nums">+91 86008 01392</a>
+          <a href="mailto:amol.rajgure@rediffmail.com" class="font-label text-label-sm hover:underline">amol.rajgure@rediffmail.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Enquiry Detail Modal -->
+    <div id="detail-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-lg w-full p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <span id="detail-id" class="font-mono text-mono-md text-light-primary"></span>
+            <h2 id="detail-title" class="font-headline text-headline-sm text-light-on-surface"></h2>
+          </div>
+          <button type="button" onclick="closeDetailModal()" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Close detail modal" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="bg-light-surface-container-low rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Customer</span>
+            <span id="detail-name" class="font-title text-title-md text-light-on-surface"></span>
+          </div>
+          <div class="flex justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Mobile</span>
+            <a id="detail-mobile" href="#" class="font-body text-body-md text-light-primary hover:underline tabular-nums"></a>
+          </div>
+          <div class="flex justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Email</span>
+            <a id="detail-email" href="#" class="font-body text-body-md text-light-primary hover:underline"></a>
+          </div>
+          <div class="flex justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Enquiry Date</span>
+            <span id="detail-date" class="font-mono text-mono-md text-light-on-surface tabular-nums"></span>
+          </div>
+          <div class="flex justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Quantity</span>
+            <span id="detail-qty" class="font-mono text-mono-md text-light-on-surface tabular-nums"></span>
+          </div>
+        </div>
+
+        <div>
+          <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Customer Message</span>
+          <p id="detail-message" class="mt-1 font-body text-body-md text-light-on-surface bg-light-surface p-gutter-md rounded border border-light-outline-variant"></p>
+        </div>
+
+        <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-end gap-gutter-sm">
+          <button type="button" onclick="closeDetailModal()" class="px-gutter-lg py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const DEFAULT_ENQUIRIES = [
+      {
+        id: 'ENQ-4821',
+        name: 'Dr. Kavita Deshmukh',
+        mobile: '+91 98220 44112',
+        email: 'kavita.careclinic@gmail.com',
+        product: 'Diabetic Socks (Therapeutic Version)',
+        quantity: 120,
+        message: 'Need 120 pairs assorted (Grey Melange & Black) for our diabetic foot care clinic in Pune.',
+        date: '2026-12-07',
+        status: 'New'
+      },
+      {
+        id: 'ENQ-4819',
+        name: 'Rohan Kulkarni',
+        mobile: '+91 97654 31890',
+        email: 'rohan@greenstepgifts.in',
+        product: 'Prisaa Bamboo Bottle',
+        quantity: 250,
+        message: 'Corporate New Year gifting requirement. Please share bulk rate and custom engraving lead time.',
+        date: '2026-12-06',
+        status: 'Quoted'
+      },
+      {
+        id: 'ENQ-4815',
+        name: 'Meera Joshi',
+        mobile: '+91 94230 11904',
+        email: 'procurement@medpluskolhapur.com',
+        product: '3X Tech Bio-Active Compression Socks',
+        quantity: 60,
+        message: 'Pharmacy counter restock for knee-high compression socks in Charcoal Grey.',
+        date: '2026-12-05',
+        status: 'Contacted'
+      },
+      {
+        id: 'ENQ-4808',
+        name: 'SiddharthPatil',
+        mobile: '+91 98901 77234',
+        email: 'siddharth@activefitstore.in',
+        product: 'Bamboo Origin Half-Terry Ankle Socks',
+        quantity: 100,
+        message: 'Pack of 2 & Pack of 3 mixed assortment for retail sports outlet.',
+        date: '2026-12-03',
+        status: 'Dispatched'
+      },
+      {
+        id: 'ENQ-4799',
+        name: 'Ananya Verma',
+        mobile: '+91 99214 55081',
+        email: 'ananya@ecohospitality.co.in',
+        product: 'Prisaa Bamboo Toothbrush (Adults)',
+        quantity: 500,
+        message: 'Monthly amenity supply for 3-star eco resort; mixed bristle colours.',
+        date: '2026-12-01',
+        status: 'Completed'
+      }
+    ];
+
+    let enquiries = [];
+    let statusFilter = 'All';
+
+    function loadEnquiries() {
+      let stored = [];
+      try {
+        const raw = localStorage.getItem('sayesha_enquiries');
+        if (raw) stored = JSON.parse(raw);
+      } catch (err) {
+        stored = [];
+      }
+      if (stored && stored.length > 0) {
+        const existingIds = new Set(stored.map(e => e.id));
+        enquiries = [...stored, ...DEFAULT_ENQUIRIES.filter(d => !existingIds.has(d.id))];
+      } else {
+        enquiries = [...DEFAULT_ENQUIRIES];
+      }
+    }
+
+    function persistEnquiries() {
+      try {
+        localStorage.setItem('sayesha_enquiries', JSON.stringify(enquiries));
+      } catch (err) {
+        // Sandboxed iframe opaque origin fallback
+      }
+    }
+
+    function updateStatus(id, newStatus) {
+      const target = enquiries.find(e => e.id === id);
+      if (!target) return;
+      target.status = newStatus;
+      persistEnquiries();
+      updateStats();
+      renderTable();
+    }
+
+    function setStatusFilter(status) {
+      statusFilter = status;
+      document.querySelectorAll('.status-tab').forEach(btn => {
+        const active = btn.getAttribute('data-status') === status;
+        btn.className = active
+          ? 'status-tab px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-primary text-light-on-primary transition-colors duration-state-change'
+          : 'status-tab px-gutter-md py-2 rounded-full font-label text-label-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change';
+      });
+      renderTable();
+    }
+
+    function updateStats() {
+      document.getElementById('stat-total').textContent = enquiries.length;
+      document.getElementById('stat-new').textContent = enquiries.filter(e => e.status === 'New').length;
+      document.getElementById('stat-quoted').textContent = enquiries.filter(e => e.status === 'Quoted' || e.status === 'Contacted').length;
+      document.getElementById('stat-dispatched').textContent = enquiries.filter(e => e.status === 'Dispatched' || e.status === 'Completed').length;
+    }
+
+    function statusBadgeClass(status) {
+      if (status === 'New') return 'bg-light-secondary-container text-light-on-secondary-container';
+      if (status === 'Dispatched' || status === 'Completed') return 'bg-eco-green text-light-on-primary';
+      return 'bg-light-surface-container-high text-light-on-surface';
+    }
+
+    function renderTable() {
+      const q = (document.getElementById('search-input').value || '').toLowerCase();
+      const filtered = enquiries.filter(e => {
+        const matchStatus = statusFilter === 'All' || e.status === statusFilter;
+        const matchQuery = !q ||
+          e.name.toLowerCase().includes(q) ||
+          e.mobile.toLowerCase().includes(q) ||
+          e.email.toLowerCase().includes(q) ||
+          e.product.toLowerCase().includes(q) ||
+          e.id.toLowerCase().includes(q);
+        return matchStatus && matchQuery;
+      });
+
+      const tbody = document.getElementById('enquiries-tbody');
+      const empty = document.getElementById('empty-state');
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      const statuses = ['New', 'Contacted', 'Quoted', 'Dispatched', 'Completed'];
+      tbody.innerHTML = filtered.map(e => `
+        <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <td class="px-gutter-lg py-gutter-md align-top">
+            <div class="font-mono text-mono-md text-light-primary tabular-nums">${e.id}</div>
+            <div class="font-body text-body-md text-light-on-surface-variant tabular-nums">${e.date}</div>
+          </td>
+          <td class="px-gutter-lg py-gutter-md align-top">
+            <div class="font-title text-title-md text-light-on-surface">${e.name}</div>
+          </td>
+          <td class="px-gutter-lg py-gutter-md align-top">
+            <div class="font-body text-body-md text-light-on-surface tabular-nums">${e.mobile}</div>
+            <div class="font-body text-body-md text-light-on-surface-variant">${e.email}</div>
+          </td>
+          <td class="px-gutter-lg py-gutter-md align-top max-w-xs">
+            <div class="font-body text-body-md text-light-on-surface">${e.product}</div>
+          </td>
+          <td class="px-gutter-lg py-gutter-md align-top">
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums">${e.quantity}</span>
+          </td>
+          <td class="px-gutter-lg py-gutter-md align-top">
+            <select
+              aria-label="Order status for ${e.id}"
+              onchange="updateStatus('${e.id}', this.value)"
+              class="rounded-full px-3 py-1 font-label text-label-sm border border-light-outline-variant ${statusBadgeClass(e.status)} focus:ring-1 focus:ring-light-primary"
+            >
+              ${statuses.map(s => `<option value="${s}" ${s === e.status ? 'selected' : ''}>${s}</option>`).join('')}
+            </select>
+          </td>
+          <td class="px-gutter-lg py-gutter-md align-top text-right">
+            <button
+              type="button"
+              onclick="openDetailModal('${e.id}')"
+              class="inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline"
+            >
+              <span>View</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            </button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function openDetailModal(id) {
+      const e = enquiries.find(x => x.id === id);
+      if (!e) return;
+      document.getElementById('detail-id').textContent = e.id;
+      document.getElementById('detail-title').textContent = e.product;
+      document.getElementById('detail-name').textContent = e.name;
+      const mob = document.getElementById('detail-mobile');
+      mob.textContent = e.mobile;
+      mob.href = 'tel:' + e.mobile.replace(/\s+/g, '');
+      const em = document.getElementById('detail-email');
+      em.textContent = e.email;
+      em.href = 'mailto:' + e.email;
+      document.getElementById('detail-date').textContent = e.date;
+      document.getElementById('detail-qty').textContent = e.quantity + ' units';
+      document.getElementById('detail-message').textContent = e.message;
+      document.getElementById('detail-modal').classList.remove('hidden');
+    }
+
+    function closeDetailModal() {
+      document.getElementById('detail-modal').classList.add('hidden');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeDetailModal();
+    });
+
+    loadEnquiries();
+    updateStats();
+    renderTable();
+  </script>
+
+
+</body></html>
